@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**32 of 77 source files documented.**
+**33 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -63,6 +63,10 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/admin/entities/`](src/modules/admin/entities/README.md)
 
 - [`admin.entity.ts`](src/modules/admin/entities/admin.entity.ts.md) — Database entity `Admin`.
+
+## `src/modules/auth/`
+
+- [`auth.controller.ts`](src/modules/auth/auth.controller.ts.md) — NestJS controller `AuthController` exposing 2 endpoints under `/auth`.
 
 ## [`src/modules/auth/dto/`](src/modules/auth/dto/README.md)
 
