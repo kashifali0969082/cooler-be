@@ -64,7 +64,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`admin.entity.ts`](src/modules/admin/entities/admin.entity.ts.md) — Database entity `Admin`.
 
-## `src/modules/auth/`
+## [`src/modules/auth/`](src/modules/auth/README.md)
 
 - [`auth.controller.ts`](src/modules/auth/auth.controller.ts.md) — NestJS controller `AuthController` exposing 2 endpoints under `/auth`.
 - [`auth.module.ts`](src/modules/auth/auth.module.ts.md) — NestJS module `AuthModule`.
