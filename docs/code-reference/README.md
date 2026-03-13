@@ -98,7 +98,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`create-item.dto.ts`](src/modules/items/dto/create-item.dto.ts.md) — DTO definitions `CreateItemDto`.
 - [`update-item.dto.ts`](src/modules/items/dto/update-item.dto.ts.md) — DTO definitions `UpdateItemDto`.
 
-## `src/modules/items/entities/`
+## [`src/modules/items/entities/`](src/modules/items/entities/README.md)
 
 - [`category.entity.ts`](src/modules/items/entities/category.entity.ts.md) — Database entity `Category`.
 - [`item.entity.ts`](src/modules/items/entities/item.entity.ts.md) — Database entity `ColumnNumericTransformer`, `Item`.
