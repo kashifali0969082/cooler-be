@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**37 of 77 source files documented.**
+**38 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -92,3 +92,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/auth/strategy/`](src/modules/auth/strategy/README.md)
 
 - [`jwt.strategy.ts`](src/modules/auth/strategy/jwt.strategy.ts.md) — Auth strategy `JwtStrategy`.
+
+## `src/modules/items/dto/`
+
+- [`create-item.dto.ts`](src/modules/items/dto/create-item.dto.ts.md) — DTO definitions `CreateItemDto`.
