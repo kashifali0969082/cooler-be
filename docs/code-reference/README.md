@@ -93,7 +93,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`jwt.strategy.ts`](src/modules/auth/strategy/jwt.strategy.ts.md) — Auth strategy `JwtStrategy`.
 
-## `src/modules/items/`
+## [`src/modules/items/`](src/modules/items/README.md)
 
 - [`category.controller.ts`](src/modules/items/category.controller.ts.md) — NestJS controller `CategoryController` exposing 5 endpoints under `/categories`.
 - [`category.service.ts`](src/modules/items/category.service.ts.md) — Service `CategoryService`.
