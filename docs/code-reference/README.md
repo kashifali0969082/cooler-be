@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**45 of 77 source files documented.**
+**46 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -99,6 +99,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`category.service.ts`](src/modules/items/category.service.ts.md) — Service `CategoryService`.
 - [`items.controller.ts`](src/modules/items/items.controller.ts.md) — NestJS controller `ItemsController` exposing 6 endpoints under `/items`.
 - [`items.module.ts`](src/modules/items/items.module.ts.md) — NestJS module `ItemsModule`.
+- [`items.service.ts`](src/modules/items/items.service.ts.md) — Service `ItemsService`.
 
 ## [`src/modules/items/dto/`](src/modules/items/dto/README.md)
 
