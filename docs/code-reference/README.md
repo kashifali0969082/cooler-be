@@ -93,7 +93,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`jwt.strategy.ts`](src/modules/auth/strategy/jwt.strategy.ts.md) — Auth strategy `JwtStrategy`.
 
-## `src/modules/items/dto/`
+## [`src/modules/items/dto/`](src/modules/items/dto/README.md)
 
 - [`create-item.dto.ts`](src/modules/items/dto/create-item.dto.ts.md) — DTO definitions `CreateItemDto`.
 - [`update-item.dto.ts`](src/modules/items/dto/update-item.dto.ts.md) — DTO definitions `UpdateItemDto`.
