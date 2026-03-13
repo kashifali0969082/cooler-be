@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**39 of 77 source files documented.**
+**40 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -97,3 +97,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`create-item.dto.ts`](src/modules/items/dto/create-item.dto.ts.md) — DTO definitions `CreateItemDto`.
 - [`update-item.dto.ts`](src/modules/items/dto/update-item.dto.ts.md) — DTO definitions `UpdateItemDto`.
+
+## `src/modules/items/entities/`
+
+- [`category.entity.ts`](src/modules/items/entities/category.entity.ts.md) — Database entity `Category`.
