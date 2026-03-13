@@ -81,6 +81,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`Jwt.interface.ts`](src/modules/auth/interface/Jwt.interface.ts.md) — Type definitions `JwtPayload`.
 
-## `src/modules/auth/strategy/`
+## [`src/modules/auth/strategy/`](src/modules/auth/strategy/README.md)
 
 - [`jwt.strategy.ts`](src/modules/auth/strategy/jwt.strategy.ts.md) — Auth strategy `JwtStrategy`.
