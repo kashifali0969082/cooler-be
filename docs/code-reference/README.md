@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**34 of 77 source files documented.**
+**35 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -68,6 +68,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`auth.controller.ts`](src/modules/auth/auth.controller.ts.md) — NestJS controller `AuthController` exposing 2 endpoints under `/auth`.
 - [`auth.module.ts`](src/modules/auth/auth.module.ts.md) — NestJS module `AuthModule`.
+- [`auth.service.ts`](src/modules/auth/auth.service.ts.md) — Service `AuthService`.
 
 ## [`src/modules/auth/dto/`](src/modules/auth/dto/README.md)
 
