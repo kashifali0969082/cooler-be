@@ -116,7 +116,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`mail.module.ts`](src/modules/mail/mail.module.ts.md) — NestJS module `MailModule`.
 - [`mail.service.ts`](src/modules/mail/mail.service.ts.md) — Service `MailService`.
 
-## `src/modules/newsletter/`
+## [`src/modules/newsletter/`](src/modules/newsletter/README.md)
 
 - [`newsletter.controller.ts`](src/modules/newsletter/newsletter.controller.ts.md) — NestJS controller `NewsletterController` exposing 1 endpoint under `/newsletter`.
 - [`newsletter.module.ts`](src/modules/newsletter/newsletter.module.ts.md) — NestJS module `NewsletterModule`.
