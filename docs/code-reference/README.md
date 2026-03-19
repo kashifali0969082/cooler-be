@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**54 of 77 source files documented.**
+**55 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -133,3 +133,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/orders/dto/`](src/modules/orders/dto/README.md)
 
 - [`create-order.dto.ts`](src/modules/orders/dto/create-order.dto.ts.md) — DTO definitions `OrderItemDto`, `CreateOrderDto`.
+
+## `src/modules/orders/entities/`
+
+- [`order.entity.ts`](src/modules/orders/entities/order.entity.ts.md) — Database entity `Order`.
