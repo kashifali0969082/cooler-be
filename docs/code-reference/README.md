@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**50 of 77 source files documented.**
+**51 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -115,6 +115,10 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`mail.module.ts`](src/modules/mail/mail.module.ts.md) — NestJS module `MailModule`.
 - [`mail.service.ts`](src/modules/mail/mail.service.ts.md) — Service `MailService`.
+
+## `src/modules/newsletter/`
+
+- [`newsletter.controller.ts`](src/modules/newsletter/newsletter.controller.ts.md) — NestJS controller `NewsletterController` exposing 1 endpoint under `/newsletter`.
 
 ## [`src/modules/newsletter/dto/`](src/modules/newsletter/dto/README.md)
 
