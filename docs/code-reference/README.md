@@ -130,6 +130,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`newsletter-subscriber.entity.ts`](src/modules/newsletter/entities/newsletter-subscriber.entity.ts.md) — Database entity `NewsletterSubscriber`.
 
-## `src/modules/orders/dto/`
+## [`src/modules/orders/dto/`](src/modules/orders/dto/README.md)
 
 - [`create-order.dto.ts`](src/modules/orders/dto/create-order.dto.ts.md) — DTO definitions `OrderItemDto`, `CreateOrderDto`.
