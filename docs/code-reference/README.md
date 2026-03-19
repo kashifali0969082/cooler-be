@@ -134,6 +134,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`create-order.dto.ts`](src/modules/orders/dto/create-order.dto.ts.md) — DTO definitions `OrderItemDto`, `CreateOrderDto`.
 
-## `src/modules/orders/entities/`
+## [`src/modules/orders/entities/`](src/modules/orders/entities/README.md)
 
 - [`order.entity.ts`](src/modules/orders/entities/order.entity.ts.md) — Database entity `Order`.
