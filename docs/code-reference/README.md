@@ -116,6 +116,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`mail.module.ts`](src/modules/mail/mail.module.ts.md) — NestJS module `MailModule`.
 - [`mail.service.ts`](src/modules/mail/mail.service.ts.md) — Service `MailService`.
 
-## `src/modules/newsletter/dto/`
+## [`src/modules/newsletter/dto/`](src/modules/newsletter/dto/README.md)
 
 - [`subscribe-newsletter.dto.ts`](src/modules/newsletter/dto/subscribe-newsletter.dto.ts.md) — DTO definitions `SubscribeNewsletterDto`.
