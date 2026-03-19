@@ -111,7 +111,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`category.entity.ts`](src/modules/items/entities/category.entity.ts.md) — Database entity `Category`.
 - [`item.entity.ts`](src/modules/items/entities/item.entity.ts.md) — Database entity `ColumnNumericTransformer`, `Item`.
 
-## `src/modules/mail/`
+## [`src/modules/mail/`](src/modules/mail/README.md)
 
 - [`mail.module.ts`](src/modules/mail/mail.module.ts.md) — NestJS module `MailModule`.
 - [`mail.service.ts`](src/modules/mail/mail.service.ts.md) — Service `MailService`.
