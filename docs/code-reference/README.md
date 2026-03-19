@@ -120,6 +120,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`subscribe-newsletter.dto.ts`](src/modules/newsletter/dto/subscribe-newsletter.dto.ts.md) — DTO definitions `SubscribeNewsletterDto`.
 
-## `src/modules/newsletter/entities/`
+## [`src/modules/newsletter/entities/`](src/modules/newsletter/entities/README.md)
 
 - [`newsletter-subscriber.entity.ts`](src/modules/newsletter/entities/newsletter-subscriber.entity.ts.md) — Database entity `NewsletterSubscriber`.
