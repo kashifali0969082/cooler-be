@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**49 of 77 source files documented.**
+**50 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -119,3 +119,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/newsletter/dto/`](src/modules/newsletter/dto/README.md)
 
 - [`subscribe-newsletter.dto.ts`](src/modules/newsletter/dto/subscribe-newsletter.dto.ts.md) — DTO definitions `SubscribeNewsletterDto`.
+
+## `src/modules/newsletter/entities/`
+
+- [`newsletter-subscriber.entity.ts`](src/modules/newsletter/entities/newsletter-subscriber.entity.ts.md) — Database entity `NewsletterSubscriber`.
