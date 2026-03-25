@@ -130,7 +130,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`newsletter-subscriber.entity.ts`](src/modules/newsletter/entities/newsletter-subscriber.entity.ts.md) — Database entity `NewsletterSubscriber`.
 
-## `src/modules/orders/`
+## [`src/modules/orders/`](src/modules/orders/README.md)
 
 - [`orders.controller.ts`](src/modules/orders/orders.controller.ts.md) — NestJS controller `OrdersController` exposing 3 endpoints under `/orders`.
 - [`orders.module.ts`](src/modules/orders/orders.module.ts.md) — NestJS module `OrdersModule`.
