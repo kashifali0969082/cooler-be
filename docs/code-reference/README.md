@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**55 of 77 source files documented.**
+**56 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -129,6 +129,10 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/newsletter/entities/`](src/modules/newsletter/entities/README.md)
 
 - [`newsletter-subscriber.entity.ts`](src/modules/newsletter/entities/newsletter-subscriber.entity.ts.md) — Database entity `NewsletterSubscriber`.
+
+## `src/modules/orders/`
+
+- [`orders.controller.ts`](src/modules/orders/orders.controller.ts.md) — NestJS controller `OrdersController` exposing 3 endpoints under `/orders`.
 
 ## [`src/modules/orders/dto/`](src/modules/orders/dto/README.md)
 
