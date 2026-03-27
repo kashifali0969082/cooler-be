@@ -151,7 +151,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`user.module.ts`](src/modules/user/user.module.ts.md) — NestJS module `UserModule`.
 - [`user.service.ts`](src/modules/user/user.service.ts.md) — Service `UserService`.
 
-## `src/shared/`
+## [`src/shared/`](src/shared/README.md)
 
 - [`shared.module.ts`](src/shared/shared.module.ts.md) — NestJS module `SharedModule`.
 
