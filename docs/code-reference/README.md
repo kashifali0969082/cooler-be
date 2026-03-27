@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**63 of 77 source files documented.**
+**64 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -154,3 +154,4 @@ Reference notes for the source files in this repository, one page per file: expo
 ## `src/shared/logger/`
 
 - [`logger.module.ts`](src/shared/logger/logger.module.ts.md) — NestJS module `LoggerModule`.
+- [`logger.service.ts`](src/shared/logger/logger.service.ts.md) — Service `LoggerService`.
