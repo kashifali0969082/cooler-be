@@ -151,7 +151,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`user.module.ts`](src/modules/user/user.module.ts.md) — NestJS module `UserModule`.
 - [`user.service.ts`](src/modules/user/user.service.ts.md) — Service `UserService`.
 
-## `src/shared/logger/`
+## [`src/shared/logger/`](src/shared/logger/README.md)
 
 - [`logger.module.ts`](src/shared/logger/logger.module.ts.md) — NestJS module `LoggerModule`.
 - [`logger.service.ts`](src/shared/logger/logger.service.ts.md) — Service `LoggerService`.
