@@ -164,6 +164,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`s3.service.ts`](src/shared/s3/s3.service.ts.md) — Service `S3Service`.
 
-## `src/utils/`
+## [`src/utils/`](src/utils/README.md)
 
 - [`helper.ts`](src/utils/helper.ts.md) — this method encode the password using bcrypt library
