@@ -3,11 +3,12 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**68 of 77 source files documented.**
+**69 of 77 source files documented.**
 
 ## `src/`
 
 - [`app.controller.ts`](src/app.controller.ts.md) — NestJS controller `AppController` exposing 1 endpoint under `/`.
+- [`app.module.ts`](src/app.module.ts.md) — NestJS module `AppModule`.
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
