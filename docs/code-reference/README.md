@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**65 of 77 source files documented.**
+**66 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -150,6 +150,10 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`user.controller.ts`](src/modules/user/user.controller.ts.md) — NestJS controller `UserController` exposing 1 endpoint under `/user`.
 - [`user.module.ts`](src/modules/user/user.module.ts.md) — NestJS module `UserModule`.
 - [`user.service.ts`](src/modules/user/user.service.ts.md) — Service `UserService`.
+
+## `src/shared/`
+
+- [`shared.module.ts`](src/shared/shared.module.ts.md) — NestJS module `SharedModule`.
 
 ## [`src/shared/logger/`](src/shared/logger/README.md)
 
