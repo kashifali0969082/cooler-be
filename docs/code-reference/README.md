@@ -156,6 +156,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`logger.module.ts`](src/shared/logger/logger.module.ts.md) — NestJS module `LoggerModule`.
 - [`logger.service.ts`](src/shared/logger/logger.service.ts.md) — Service `LoggerService`.
 
-## `src/shared/s3/`
+## [`src/shared/s3/`](src/shared/s3/README.md)
 
 - [`s3.service.ts`](src/shared/s3/s3.service.ts.md) — Service `S3Service`.
