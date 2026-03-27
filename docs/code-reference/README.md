@@ -145,7 +145,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`order.entity.ts`](src/modules/orders/entities/order.entity.ts.md) — Database entity `Order`.
 
-## `src/modules/user/`
+## [`src/modules/user/`](src/modules/user/README.md)
 
 - [`user.controller.ts`](src/modules/user/user.controller.ts.md) — NestJS controller `UserController` exposing 1 endpoint under `/user`.
 - [`user.module.ts`](src/modules/user/user.module.ts.md) — NestJS module `UserModule`.
