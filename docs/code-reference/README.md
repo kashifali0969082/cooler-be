@@ -3,13 +3,14 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**70 of 77 source files documented.**
+**71 of 77 source files documented.**
 
 ## `src/`
 
 - [`app.controller.ts`](src/app.controller.ts.md) — NestJS controller `AppController` exposing 1 endpoint under `/`.
 - [`app.module.ts`](src/app.module.ts.md) — NestJS module `AppModule`.
 - [`app.service.ts`](src/app.service.ts.md) — Service `AppService`.
+- [`env-paths.ts`](src/env-paths.ts.md) — cooler-be/ — resolves correctly when running compiled output from `dist/`.
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
