@@ -23,6 +23,14 @@ export class Item extends Model {
   })
   price: number;
 
+  @Column('decimal', {
+    precision: 10,
+    scale: 2,
+    transformer: new ColumnNumericTransformer(),
+    nullable: true,
+  })
+  discountedPrice: number | null;
+
   @Column()
   image: string;
 

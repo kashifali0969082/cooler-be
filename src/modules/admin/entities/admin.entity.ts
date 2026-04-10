@@ -16,6 +16,12 @@ export class Admin extends Model {
   @Column({ default: 'admin' })
   role: string;
 
+  @Column({ type: 'varchar', length: 6, nullable: true })
+  passwordResetOtp: string | null;
+
+  @Column({ type: 'timestamp', nullable: true })
+  passwordResetOtpExpiresAt: Date | null;
+
   @BeforeInsert()
   async hashPassword() {
     if (this.password) {

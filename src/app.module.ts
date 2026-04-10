@@ -1,23 +1,30 @@
+import { join } from 'path';
 import { Module } from '@nestjs/common';
+import { APP_GUARD } from '@nestjs/core';
+import { ThrottlerGuard } from '@nestjs/throttler';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { ConfigModule, ConfigService } from '@nestjs/config';
-import { config } from 'dotenv';
 import { ThrottlerModule } from '@nestjs/throttler';
+import { getProjectRoot } from './env-paths';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AdminModule } from './modules/admin/admin.module';
 import { ItemsModule } from './modules/items/items.module';
 import { OrdersModule } from './modules/orders/orders.module';
 import { MailModule } from './modules/mail/mail.module';
+import { NewsletterModule } from './modules/newsletter/newsletter.module';
 import { SharedModule } from './shared/shared.module';
 
-config();
+const projectRoot = getProjectRoot();
 
 @Module({
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
-      envFilePath: ['.env', `.env.${process.env.NODE_ENV}`],
+      envFilePath: [
+        join(projectRoot, '.env'),
+        join(projectRoot, `.env.${process.env.NODE_ENV || 'development'}`),
+      ],
     }),
 
     ThrottlerModule.forRoot([
@@ -46,9 +53,16 @@ config();
     ItemsModule,
     OrdersModule,
     MailModule,
+    NewsletterModule,
     SharedModule,
   ],
   controllers: [AppController],
-  providers: [AppService],
+  providers: [
+    AppService,
+    {
+      provide: APP_GUARD,
+      useClass: ThrottlerGuard,
+    },
+  ],
 })
 export class AppModule {}

@@ -9,6 +9,14 @@ import { ApiTags, ApiOperation, ApiBearerAuth } from '@nestjs/swagger';
 export class OrdersController {
   constructor(private readonly ordersService: OrdersService) {}
 
+  @ApiOperation({
+    summary: 'Bank + WhatsApp for checkout (public; configure via env)',
+  })
+  @Get('checkout-info')
+  getCheckoutInfo() {
+    return this.ordersService.getCheckoutInfo();
+  }
+
   @ApiOperation({ summary: 'Place an order (triggers WhatsApp notification)' })
   @HttpCode(201)
   @Post()

@@ -1,17 +1,15 @@
 import { registerAs } from '@nestjs/config';
 
 import { DataSource, DataSourceOptions } from 'typeorm';
-import { config } from 'dotenv';
-// loading the environment variables
-config();
-// loading the environment variables according to the path of env
-config({ path: `.env.${process.env.NODE_ENV}` });
+import { loadAppEnv } from '../load-env';
+
+loadAppEnv();
 const prod = process.env.NODE_ENV === 'production';
 
 const dataSourceOptions: DataSourceOptions = {
   type: 'postgres',
   host: process.env.DATABASE_HOST,
-  port: parseInt(process.env.DATABASE_PORT, 10) || 3360,
+  port: parseInt(process.env.DATABASE_PORT, 10) || 5432,
   username: process.env.DATABASE_USER_NAME,
   password: process.env.DATABASE_PASSWORD,
   database: process.env.DATABASE_NAME,

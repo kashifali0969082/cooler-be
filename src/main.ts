@@ -1,3 +1,5 @@
+import './load-env';
+
 import { NestFactory } from '@nestjs/core';
 import { HttpStatus, Logger, ValidationPipe } from '@nestjs/common';
 import { AppModule } from './app.module';

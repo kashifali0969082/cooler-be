@@ -48,8 +48,18 @@ export class ItemsController {
     @Query('page') page: string = '1',
     @Query('limit') limit: string = '10',
     @Query('categoryId') categoryId?: string,
+    @Query('minPrice') minPrice?: string,
+    @Query('maxPrice') maxPrice?: string,
   ) {
-    return this.itemsService.findAll(+page, +limit, categoryId ? +categoryId : undefined);
+    const minP = minPrice != null && minPrice !== '' ? Number(minPrice) : undefined;
+    const maxP = maxPrice != null && maxPrice !== '' ? Number(maxPrice) : undefined;
+    return this.itemsService.findAll(
+      +page,
+      +limit,
+      categoryId ? +categoryId : undefined,
+      Number.isFinite(minP) ? minP : undefined,
+      Number.isFinite(maxP) ? maxP : undefined,
+    );
   }
 
   @Get(':id')
