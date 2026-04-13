@@ -1,6 +1,6 @@
 export const APP_NAME: string = process.env.APP_NAME || 'app';
 
-export const port = parseInt(process.env.PORT, 10) || 3001;
+export const port = parseInt(process.env.PORT, 10) || 3002;
 
 export const globalPrefix = process.env.GLOBAL_PREFIX || 'api';
 
