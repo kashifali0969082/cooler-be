@@ -8,17 +8,6 @@ var __decorate = (this && this.__decorate) || function (decorators, target, key,
 var __metadata = (this && this.__metadata) || function (k, v) {
     if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
 };
-var __rest = (this && this.__rest) || function (s, e) {
-    var t = {};
-    for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p) && e.indexOf(p) < 0)
-        t[p] = s[p];
-    if (s != null && typeof Object.getOwnPropertySymbols === "function")
-        for (var i = 0, p = Object.getOwnPropertySymbols(s); i < p.length; i++) {
-            if (e.indexOf(p[i]) < 0 && Object.prototype.propertyIsEnumerable.call(s, p[i]))
-                t[p[i]] = s[p[i]];
-        }
-    return t;
-};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.AuthService = void 0;
 const common_1 = require("@nestjs/common");
@@ -36,7 +25,7 @@ let AuthService = class AuthService {
         const user = await this.usersService.getByUserByEmail(body.email);
         if (!user)
             throw new common_1.HttpException('Invalid email/password', common_1.HttpStatus.NOT_FOUND);
-        const { password } = user, rest = __rest(user, ["password"]);
+        const { password, ...rest } = user;
         const verifyPassword = await utils_1.Helper.comparePassword(body.password, password);
         if (!verifyPassword)
             throw new common_1.HttpException('Invalid email/password', common_1.HttpStatus.NOT_FOUND);
@@ -47,19 +36,25 @@ let AuthService = class AuthService {
         return {
             status: common_1.HttpStatus.OK,
             message: 'Logged in successfully. ✔️',
-            data: Object.assign(Object.assign({}, rest), { access_token: jwt_token }),
+            data: {
+                ...rest,
+                access_token: jwt_token,
+            },
         };
     }
     async registration(body) {
         const user = await this.usersService.register(body);
-        const { password } = user, rest = __rest(user, ["password"]);
+        const { password, ...rest } = user;
         const jwt_token = await this.createAccessToken({
             id: user.id,
             email: user.email,
         });
         return {
             status: common_1.HttpStatus.OK,
-            data: Object.assign(Object.assign({}, rest), { access_token: jwt_token }),
+            data: {
+                ...rest,
+                access_token: jwt_token,
+            },
         };
     }
     async createAccessToken(payload) {

@@ -68,7 +68,6 @@ let AdminService = AdminService_1 = class AdminService {
         await this.adminRepository.save(admin);
     }
     async reconcilePrimaryAdmin() {
-        var _a;
         const legacy = await this.findAdminByEmailCaseInsensitive('admin@cooler.com');
         if (legacy) {
             const targetTaken = await this.findAdminByEmailCaseInsensitive(this.primaryAdminEmail);
@@ -89,7 +88,7 @@ let AdminService = AdminService_1 = class AdminService {
                 primary = all[0];
             }
         }
-        const syncPwd = ((_a = this.config.get('ADMIN_SYNC_PRIMARY_PASSWORD')) === null || _a === void 0 ? void 0 : _a.trim()) === 'true';
+        const syncPwd = this.config.get('ADMIN_SYNC_PRIMARY_PASSWORD')?.trim() === 'true';
         if (syncPwd && primary) {
             const alreadyOk = await bcrypt.compare(this.primaryAdminInitialPassword, primary.password);
             if (!alreadyOk) {
@@ -99,13 +98,12 @@ let AdminService = AdminService_1 = class AdminService {
         }
     }
     async login(dto) {
-        var _a, _b, _c;
-        const email = (_b = (_a = dto.email) === null || _a === void 0 ? void 0 : _a.trim()) !== null && _b !== void 0 ? _b : '';
+        const email = dto.email?.trim() ?? '';
         const admin = await this.findAdminByEmailCaseInsensitive(email);
         if (!admin) {
             throw new common_1.HttpException('Invalid credentials', common_1.HttpStatus.UNAUTHORIZED);
         }
-        const rawPassword = (_c = dto.password) !== null && _c !== void 0 ? _c : '';
+        const rawPassword = dto.password ?? '';
         const isMatch = await bcrypt.compare(rawPassword, admin.password);
         if (!isMatch) {
             throw new common_1.HttpException('Invalid credentials', common_1.HttpStatus.UNAUTHORIZED);
@@ -157,8 +155,7 @@ let AdminService = AdminService_1 = class AdminService {
         return admin;
     }
     async requestPasswordReset(dto) {
-        var _a;
-        const notifyTo = ((_a = this.config.get('ADMIN_PASSWORD_RESET_EMAIL')) === null || _a === void 0 ? void 0 : _a.trim()) ||
+        const notifyTo = this.config.get('ADMIN_PASSWORD_RESET_EMAIL')?.trim() ||
             this.primaryAdminEmail;
         const admin = await this.findAdminByEmailCaseInsensitive(dto.email);
         const genericMessage = 'If an account exists for this email, a verification code was sent to the registered recovery address.';
@@ -173,7 +170,7 @@ let AdminService = AdminService_1 = class AdminService {
         try {
             await this.mailService.sendAdminPasswordResetOtp(notifyTo, otp, admin.email);
         }
-        catch (_b) {
+        catch {
             admin.passwordResetOtp = null;
             admin.passwordResetOtpExpiresAt = null;
             await this.adminRepository.save(admin);

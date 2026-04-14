@@ -28,7 +28,7 @@ let JwtAuthGuard = class JwtAuthGuard extends (0, passport_1.AuthGuard)('jwt') {
         return super.canActivate(context);
     }
     handleRequest(err, user, info) {
-        if (info && (info === null || info === void 0 ? void 0 : info.name) === 'TokenExpiredError') {
+        if (info && info?.name === 'TokenExpiredError') {
             throw new common_1.HttpException(`Token is expired`, 401);
         }
         if (err || !user) {

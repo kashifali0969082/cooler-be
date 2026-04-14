@@ -17,7 +17,6 @@ let AllExceptionsFilter = class AllExceptionsFilter {
         this.httpAdapterHost = httpAdapterHost;
     }
     catch(exception, host) {
-        var _a;
         const { httpAdapter } = this.httpAdapterHost;
         const ctx = host.switchToHttp();
         let httpStatus = common_1.HttpStatus.INTERNAL_SERVER_ERROR;
@@ -31,7 +30,7 @@ let AllExceptionsFilter = class AllExceptionsFilter {
         if (exception instanceof Error) {
             msg = exception.message;
         }
-        httpErrors = (_a = exception === null || exception === void 0 ? void 0 : exception.response) === null || _a === void 0 ? void 0 : _a.message;
+        httpErrors = exception?.response?.message;
         const responseBody = {
             succeeded: succeeded,
             statusCode: httpStatus,

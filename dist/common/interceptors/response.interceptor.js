@@ -16,16 +16,15 @@ class ResponseInterceptor {
         const response = context.switchToHttp().getResponse();
         const request = context.switchToHttp().getRequest();
         return call$.pipe((0, rxjs_1.map)((data) => {
-            var _a, _b;
             const payload = isPaginatedListPayload(data)
                 ? data
-                : (0, class_validator_1.isArray)(data === null || data === void 0 ? void 0 : data.data)
+                : (0, class_validator_1.isArray)(data?.data)
                     ? data.data
-                    : (_b = (_a = data === null || data === void 0 ? void 0 : data.data) !== null && _a !== void 0 ? _a : data) !== null && _b !== void 0 ? _b : null;
+                    : data?.data ?? data ?? null;
             return {
-                statusCode: (data === null || data === void 0 ? void 0 : data.status) || response.statusCode,
-                message: (data === null || data === void 0 ? void 0 : data.message)
-                    ? data === null || data === void 0 ? void 0 : data.message
+                statusCode: data?.status || response.statusCode,
+                message: data?.message
+                    ? data?.message
                     : request.method === 'POST'
                         ? 'Record saved successfully. ✅'
                         : request.method === 'PATCH' || request.method === 'PUT'
@@ -34,7 +33,7 @@ class ResponseInterceptor {
                                 ? 'Record deleted successfully. 🗑️'
                                 : 'Operation successful. ✔️',
                 data: payload,
-                metadata: data === null || data === void 0 ? void 0 : data.metaInfo,
+                metadata: data?.metaInfo,
             };
         }));
     }

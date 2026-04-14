@@ -23,13 +23,12 @@ let MailService = MailService_1 = class MailService {
         this.transporter = nodemailer.createTransport(this.buildSmtpOptions());
     }
     buildSmtpOptions() {
-        var _a, _b, _c;
-        const host = (_a = this.config.get('SMTP_HOST')) === null || _a === void 0 ? void 0 : _a.trim();
+        const host = this.config.get('SMTP_HOST')?.trim();
         const port = parseInt(this.config.get('SMTP_PORT') || '587', 10);
         const secureEnv = this.config.get('SMTP_SECURE') === 'true';
         const secure = secureEnv || port === 465;
-        const user = (_b = this.config.get('SMTP_USER')) === null || _b === void 0 ? void 0 : _b.trim();
-        const pass = (_c = this.config.get('SMTP_PASS')) !== null && _c !== void 0 ? _c : '';
+        const user = this.config.get('SMTP_USER')?.trim();
+        const pass = this.config.get('SMTP_PASS') ?? '';
         if (!host) {
             this.logger.warn('SMTP_HOST is not set — emails will fail until you configure SMTP in .env (see .env.example).');
         }
@@ -47,9 +46,8 @@ let MailService = MailService_1 = class MailService {
         return options;
     }
     getFromAddress() {
-        var _a, _b;
-        return (((_a = this.config.get('SMTP_FROM')) === null || _a === void 0 ? void 0 : _a.trim()) ||
-            ((_b = this.config.get('SMTP_USER')) === null || _b === void 0 ? void 0 : _b.trim()) ||
+        return (this.config.get('SMTP_FROM')?.trim() ||
+            this.config.get('SMTP_USER')?.trim() ||
             'noreply@localhost');
     }
     async sendCredentialUpdateEmail(to, changes) {

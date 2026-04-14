@@ -106,13 +106,12 @@ let ItemsService = class ItemsService {
         return item;
     }
     async update(id, updateItemDto, file) {
-        var _a;
         const item = await this.findOne(id);
         if (file) {
             updateItemDto.image = await this.s3Service.uploadFile(file);
         }
         const nextPrice = updateItemDto.price !== undefined ? Number(updateItemDto.price) : Number(item.price);
-        let nextDiscounted = (_a = item.discountedPrice) !== null && _a !== void 0 ? _a : null;
+        let nextDiscounted = item.discountedPrice ?? null;
         const dtoRecord = updateItemDto;
         if (Object.prototype.hasOwnProperty.call(dtoRecord, 'discountedPrice')) {
             const raw = dtoRecord.discountedPrice;

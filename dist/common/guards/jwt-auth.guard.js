@@ -32,7 +32,7 @@ let JwtAuthGuard = class JwtAuthGuard {
             request.user = { id: payload.id, email: payload.email, adminId: payload.adminId };
             return true;
         }
-        catch (_a) {
+        catch {
             throw new common_1.UnauthorizedException('Invalid or expired token');
         }
     }
