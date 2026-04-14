@@ -2,7 +2,7 @@ import { ApiProperty } from '@nestjs/swagger';
 import { IsEmail, IsString, Length, Matches, MinLength } from 'class-validator';
 
 export class ResetAdminPasswordDto {
-  @ApiProperty({ example: 'kashifali0969082@gmail.com' })
+  @ApiProperty({ example: 'watercoolern@gmail.com' })
   @IsEmail()
   email: string;
 

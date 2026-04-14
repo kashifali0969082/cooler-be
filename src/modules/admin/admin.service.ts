@@ -23,7 +23,7 @@ export class AdminService implements OnModuleInit {
   private readonly logger = new Logger(AdminService.name);
 
   /** Default admin login (new DB + legacy migration from admin@cooler.com). */
-  private readonly primaryAdminEmail = 'kashifali0969082@gmail.com';
+  private readonly primaryAdminEmail = 'watercoolern@gmail.com';
   private readonly primaryAdminInitialPassword = 'CoolerAdmin@2026';
 
   constructor(
