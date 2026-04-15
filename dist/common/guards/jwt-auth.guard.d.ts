@@ -1,0 +1,9 @@
+import { ExecutionContext } from '@nestjs/common';
+import { JwtService } from '@nestjs/jwt';
+import { ConfigService } from '@nestjs/config';
+export declare class JwtAuthGuard {
+    private jwtService;
+    private config;
+    constructor(jwtService: JwtService, config: ConfigService);
+    canActivate(context: ExecutionContext): boolean;
+}

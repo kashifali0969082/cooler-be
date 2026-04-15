@@ -1,0 +1,9 @@
+export declare const APP_NAME: string;
+export declare const port: number;
+export declare const globalPrefix: string;
+export declare const appName: string;
+export declare const isSwagger: string;
+export declare const swaggerPath: string;
+export declare const isDev: boolean;
+export declare const isTest: boolean;
+export declare const jwtExpiry: string;
