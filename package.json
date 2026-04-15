@@ -42,7 +42,6 @@
     "@nestjs/websockets": "^10.4.15",
     "@types/multer": "^2.1.0",
     "@types/nodemailer": "^7.0.11",
-    "@types/uuid": "^10.0.0",
     "bcrypt": "^5.1.1",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.1",
@@ -58,7 +57,6 @@
     "rxjs": "^7.8.1",
     "twilio": "^5.13.0",
     "typeorm": "^0.3.20",
-    "uuid": "^13.0.0",
     "winston": "^3.17.0",
     "winston-daily-rotate-file": "^5.0.0"
   },

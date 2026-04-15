@@ -11,10 +11,10 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 var S3Service_1;
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.S3Service = void 0;
+const crypto_1 = require("crypto");
 const common_1 = require("@nestjs/common");
 const config_1 = require("@nestjs/config");
 const client_s3_1 = require("@aws-sdk/client-s3");
-const uuid_1 = require("uuid");
 let S3Service = S3Service_1 = class S3Service {
     constructor(config) {
         this.config = config;
@@ -31,7 +31,7 @@ let S3Service = S3Service_1 = class S3Service {
     }
     async uploadFile(file) {
         const bucket = this.config.get('S3_BUCKET_NAME');
-        const key = `cooler-items/${(0, uuid_1.v4)()}-${file.originalname.replace(/\s+/g, '-')}`;
+        const key = `cooler-items/${(0, crypto_1.randomUUID)()}-${file.originalname.replace(/\s+/g, '-')}`;
         try {
             const command = new client_s3_1.PutObjectCommand({
                 Bucket: bucket,

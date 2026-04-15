@@ -1,7 +1,7 @@
+import { randomUUID } from 'crypto';
 import { Injectable, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import { S3Client, PutObjectCommand } from '@aws-sdk/client-s3';
-import { v4 as uuidv4 } from 'uuid';
 
 @Injectable()
 export class S3Service {
@@ -22,7 +22,7 @@ export class S3Service {
 
   async uploadFile(file: Express.Multer.File): Promise<string> {
     const bucket = this.config.get<string>('S3_BUCKET_NAME');
-    const key = `cooler-items/${uuidv4()}-${file.originalname.replace(/\s+/g, '-')}`;
+    const key = `cooler-items/${randomUUID()}-${file.originalname.replace(/\s+/g, '-')}`;
 
     try {
       const command = new PutObjectCommand({
