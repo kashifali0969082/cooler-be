@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**75 of 77 source files documented.**
+**76 of 77 source files documented.**
 
 ## [`src/`](src/README.md)
 
@@ -178,3 +178,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/utils/`](src/utils/README.md)
 
 - [`helper.ts`](src/utils/helper.ts.md) — this method encode the password using bcrypt library
+
+## `test/`
+
+- [`app.e2e-spec.ts`](test/app.e2e-spec.ts.md) — Test suite with 1 test case.
