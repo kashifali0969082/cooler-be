@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**72 of 77 source files documented.**
+**73 of 77 source files documented.**
 
 ## `src/`
 
@@ -12,6 +12,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`app.service.ts`](src/app.service.ts.md) — Service `AppService`.
 - [`env-paths.ts`](src/env-paths.ts.md) — cooler-be/ — resolves correctly when running compiled output from `dist/`.
 - [`load-env.ts`](src/load-env.ts.md) — Load `.env` then `.env.<NODE_ENV>` from the package root (not cwd).
+- [`main.ts`](src/main.ts.md) — Module with 1 function.
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
