@@ -5,7 +5,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 **75 of 77 source files documented.**
 
-## `src/`
+## [`src/`](src/README.md)
 
 - [`app.controller.ts`](src/app.controller.ts.md) — NestJS controller `AppController` exposing 1 endpoint under `/`.
 - [`app.module.ts`](src/app.module.ts.md) — NestJS module `AppModule`.
