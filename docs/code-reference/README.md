@@ -179,6 +179,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`helper.ts`](src/utils/helper.ts.md) — this method encode the password using bcrypt library
 
-## `test/`
+## [`test/`](test/README.md)
 
 - [`app.e2e-spec.ts`](test/app.e2e-spec.ts.md) — Test suite with 1 test case.
