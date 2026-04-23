@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**74 of 77 source files documented.**
+**75 of 77 source files documented.**
 
 ## `src/`
 
@@ -14,6 +14,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`load-env.ts`](src/load-env.ts.md) — Load `.env` then `.env.<NODE_ENV>` from the package root (not cwd).
 - [`main.ts`](src/main.ts.md) — Module with 1 function.
 - [`swagger-setup.ts`](src/swagger-setup.ts.md) — Module `setupSwagger`.
+- [`app.controller.spec.ts`](src/app.controller.spec.ts.md) — Test suite with 1 test case.
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
