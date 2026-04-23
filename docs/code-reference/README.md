@@ -3,7 +3,11 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**76 of 77 source files documented.**
+**77 of 77 source files documented.**
+
+## `./`
+
+- [`.eslintrc.js`](.eslintrc.js.md) — Module.
 
 ## [`src/`](src/README.md)
 
