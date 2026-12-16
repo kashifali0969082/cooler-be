@@ -11,7 +11,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`env.ts`](src/common/constants/env.ts.md) — Module `APP_NAME`, `port` and others.
 - [`http-responses.types.ts`](src/common/constants/http-responses.types.ts.md) — Module `enum`.
 
-## `src/common/decorators/`
+## [`src/common/decorators/`](src/common/decorators/README.md)
 
 - [`error.decorator.ts`](src/common/decorators/error.decorator.ts.md) — Decorators `ApiErrorDecorator`.
 - [`roles.decorator.ts`](src/common/decorators/roles.decorator.ts.md) — Decorators `ROLES_KEY`, `Roles`.
