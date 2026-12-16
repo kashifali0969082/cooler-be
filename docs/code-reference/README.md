@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**4 of 77 source files documented.**
+**5 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -14,3 +14,4 @@ Reference notes for the source files in this repository, one page per file: expo
 ## `src/common/decorators/`
 
 - [`error.decorator.ts`](src/common/decorators/error.decorator.ts.md) — Decorators `ApiErrorDecorator`.
+- [`roles.decorator.ts`](src/common/decorators/roles.decorator.ts.md) — Decorators `ROLES_KEY`, `Roles`.
