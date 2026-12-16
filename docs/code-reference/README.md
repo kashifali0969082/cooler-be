@@ -54,6 +54,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`reset-admin-password.dto.ts`](src/modules/admin/dto/reset-admin-password.dto.ts.md) — DTO definitions `ResetAdminPasswordDto`.
 - [`update-credentials.dto.ts`](src/modules/admin/dto/update-credentials.dto.ts.md) — DTO definitions `UpdateCredentialsDto`.
 
-## `src/modules/admin/entities/`
+## [`src/modules/admin/entities/`](src/modules/admin/entities/README.md)
 
 - [`admin.entity.ts`](src/modules/admin/entities/admin.entity.ts.md) — Database entity `Admin`.
