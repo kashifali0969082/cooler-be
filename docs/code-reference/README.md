@@ -47,7 +47,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`base.entity.ts`](src/entities/base.entity.ts.md) — Database entity `Model`.
 - [`user.entity.ts`](src/entities/user.entity.ts.md) — Database entity `User`.
 
-## `src/modules/admin/dto/`
+## [`src/modules/admin/dto/`](src/modules/admin/dto/README.md)
 
 - [`login-admin.dto.ts`](src/modules/admin/dto/login-admin.dto.ts.md) — DTO definitions `LoginAdminDto`.
 - [`request-admin-password-reset.dto.ts`](src/modules/admin/dto/request-admin-password-reset.dto.ts.md) — DTO definitions `RequestAdminPasswordResetDto`.
