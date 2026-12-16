@@ -17,6 +17,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`roles.decorator.ts`](src/common/decorators/roles.decorator.ts.md) — Decorators `ROLES_KEY`, `Roles`.
 - [`swagger.decorator.ts`](src/common/decorators/swagger.decorator.ts.md) — like to @ApiSecurity('auth')
 
-## `src/common/dto/`
+## [`src/common/dto/`](src/common/dto/README.md)
 
 - [`error.dto.ts`](src/common/dto/error.dto.ts.md) — DTO definitions `ErrorDTO`.
