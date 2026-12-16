@@ -64,7 +64,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`admin.entity.ts`](src/modules/admin/entities/admin.entity.ts.md) — Database entity `Admin`.
 
-## `src/modules/auth/dto/`
+## [`src/modules/auth/dto/`](src/modules/auth/dto/README.md)
 
 - [`auth.dto.ts`](src/modules/auth/dto/auth.dto.ts.md) — DTO definitions `AuthDto`.
 - [`otp-code.dto.ts`](src/modules/auth/dto/otp-code.dto.ts.md) — DTO definitions `OtpCodeDto`.
