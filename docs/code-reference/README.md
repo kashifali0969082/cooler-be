@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**31 of 77 source files documented.**
+**32 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -80,3 +80,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/auth/interface/`](src/modules/auth/interface/README.md)
 
 - [`Jwt.interface.ts`](src/modules/auth/interface/Jwt.interface.ts.md) — Type definitions `JwtPayload`.
+
+## `src/modules/auth/strategy/`
+
+- [`jwt.strategy.ts`](src/modules/auth/strategy/jwt.strategy.ts.md) — Auth strategy `JwtStrategy`.
