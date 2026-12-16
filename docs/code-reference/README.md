@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**21 of 77 source files documented.**
+**22 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -50,6 +50,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## `src/modules/admin/`
 
 - [`admin.controller.ts`](src/modules/admin/admin.controller.ts.md) — NestJS controller `AdminController` exposing 5 endpoints under `/admin`.
+- [`admin.module.ts`](src/modules/admin/admin.module.ts.md) — NestJS module `AdminModule`.
 
 ## [`src/modules/admin/dto/`](src/modules/admin/dto/README.md)
 
