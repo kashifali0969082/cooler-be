@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**24 of 77 source files documented.**
+**25 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -67,3 +67,4 @@ Reference notes for the source files in this repository, one page per file: expo
 ## `src/modules/auth/dto/`
 
 - [`auth.dto.ts`](src/modules/auth/dto/auth.dto.ts.md) — DTO definitions `AuthDto`.
+- [`otp-code.dto.ts`](src/modules/auth/dto/otp-code.dto.ts.md) — DTO definitions `OtpCodeDto`.
