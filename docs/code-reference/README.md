@@ -25,6 +25,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`roles.enum.ts`](src/common/enums/roles.enum.ts.md) — Type definitions `Role`.
 
-## `src/common/filters/`
+## [`src/common/filters/`](src/common/filters/README.md)
 
 - [`http-exception.filter.ts`](src/common/filters/http-exception.filter.ts.md) — Exception filter `AllExceptionsFilter`.
