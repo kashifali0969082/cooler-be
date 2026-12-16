@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**13 of 77 source files documented.**
+**14 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -41,3 +41,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/config/`](src/config/README.md)
 
 - [`databaseConfig.ts`](src/config/databaseConfig.ts.md) — Configuration `connectionSource`.
+
+## `src/entities/`
+
+- [`base.entity.ts`](src/entities/base.entity.ts.md) — Database entity `Model`.
