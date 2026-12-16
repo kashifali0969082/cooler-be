@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**30 of 77 source files documented.**
+**31 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -76,3 +76,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/modules/auth/guards/`](src/modules/auth/guards/README.md)
 
 - [`local-auth.guard.ts`](src/modules/auth/guards/local-auth.guard.ts.md) — Guard `JwtAuthGuard`.
+
+## `src/modules/auth/interface/`
+
+- [`Jwt.interface.ts`](src/modules/auth/interface/Jwt.interface.ts.md) — Type definitions `JwtPayload`.
