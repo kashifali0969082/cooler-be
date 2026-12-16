@@ -21,6 +21,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`error.dto.ts`](src/common/dto/error.dto.ts.md) — DTO definitions `ErrorDTO`.
 
-## `src/common/enums/`
+## [`src/common/enums/`](src/common/enums/README.md)
 
 - [`roles.enum.ts`](src/common/enums/roles.enum.ts.md) — Type definitions `Role`.
