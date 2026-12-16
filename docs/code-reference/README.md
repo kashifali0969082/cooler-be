@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**9 of 77 source files documented.**
+**10 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -28,3 +28,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/common/filters/`](src/common/filters/README.md)
 
 - [`http-exception.filter.ts`](src/common/filters/http-exception.filter.ts.md) — Exception filter `AllExceptionsFilter`.
+
+## `src/common/guards/`
+
+- [`jwt-auth.guard.ts`](src/common/guards/jwt-auth.guard.ts.md) — Guard `JwtAuthGuard`.
