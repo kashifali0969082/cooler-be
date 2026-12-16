@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**18 of 77 source files documented.**
+**19 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -52,3 +52,4 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`login-admin.dto.ts`](src/modules/admin/dto/login-admin.dto.ts.md) — DTO definitions `LoginAdminDto`.
 - [`request-admin-password-reset.dto.ts`](src/modules/admin/dto/request-admin-password-reset.dto.ts.md) — DTO definitions `RequestAdminPasswordResetDto`.
 - [`reset-admin-password.dto.ts`](src/modules/admin/dto/reset-admin-password.dto.ts.md) — DTO definitions `ResetAdminPasswordDto`.
+- [`update-credentials.dto.ts`](src/modules/admin/dto/update-credentials.dto.ts.md) — DTO definitions `UpdateCredentialsDto`.
