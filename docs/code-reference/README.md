@@ -73,6 +73,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`update-auth.dto.ts`](src/modules/auth/dto/update-auth.dto.ts.md) — DTO definitions `UpdateAuthDto`.
 - [`verify-otp.dto.ts`](src/modules/auth/dto/verify-otp.dto.ts.md) — DTO definitions `verifyOtpCodeDto`.
 
-## `src/modules/auth/guards/`
+## [`src/modules/auth/guards/`](src/modules/auth/guards/README.md)
 
 - [`local-auth.guard.ts`](src/modules/auth/guards/local-auth.guard.ts.md) — Guard `JwtAuthGuard`.
