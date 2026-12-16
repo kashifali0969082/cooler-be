@@ -38,6 +38,6 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`logging.interceptor.ts`](src/common/interceptors/logging.interceptor.ts.md) — Interceptor `LoggingInterceptor`.
 - [`response.interceptor.ts`](src/common/interceptors/response.interceptor.ts.md) — Interceptor `ResponseInterceptor`.
 
-## `src/config/`
+## [`src/config/`](src/config/README.md)
 
 - [`databaseConfig.ts`](src/config/databaseConfig.ts.md) — Configuration `connectionSource`.
