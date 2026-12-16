@@ -33,7 +33,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`jwt-auth.guard.ts`](src/common/guards/jwt-auth.guard.ts.md) — Guard `JwtAuthGuard`.
 
-## `src/common/interceptors/`
+## [`src/common/interceptors/`](src/common/interceptors/README.md)
 
 - [`logging.interceptor.ts`](src/common/interceptors/logging.interceptor.ts.md) — Interceptor `LoggingInterceptor`.
 - [`response.interceptor.ts`](src/common/interceptors/response.interceptor.ts.md) — Interceptor `ResponseInterceptor`.
