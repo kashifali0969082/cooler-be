@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**10 of 77 source files documented.**
+**11 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -32,3 +32,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/common/guards/`](src/common/guards/README.md)
 
 - [`jwt-auth.guard.ts`](src/common/guards/jwt-auth.guard.ts.md) — Guard `JwtAuthGuard`.
+
+## `src/common/interceptors/`
+
+- [`logging.interceptor.ts`](src/common/interceptors/logging.interceptor.ts.md) — Interceptor `LoggingInterceptor`.
