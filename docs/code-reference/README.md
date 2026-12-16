@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**8 of 77 source files documented.**
+**9 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -24,3 +24,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/common/enums/`](src/common/enums/README.md)
 
 - [`roles.enum.ts`](src/common/enums/roles.enum.ts.md) — Type definitions `Role`.
+
+## `src/common/filters/`
+
+- [`http-exception.filter.ts`](src/common/filters/http-exception.filter.ts.md) — Exception filter `AllExceptionsFilter`.
