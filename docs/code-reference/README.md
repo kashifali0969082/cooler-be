@@ -42,7 +42,7 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`databaseConfig.ts`](src/config/databaseConfig.ts.md) — Configuration `connectionSource`.
 
-## `src/entities/`
+## [`src/entities/`](src/entities/README.md)
 
 - [`base.entity.ts`](src/entities/base.entity.ts.md) — Database entity `Model`.
 - [`user.entity.ts`](src/entities/user.entity.ts.md) — Database entity `User`.
