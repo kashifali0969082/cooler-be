@@ -29,6 +29,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`http-exception.filter.ts`](src/common/filters/http-exception.filter.ts.md) — Exception filter `AllExceptionsFilter`.
 
-## `src/common/guards/`
+## [`src/common/guards/`](src/common/guards/README.md)
 
 - [`jwt-auth.guard.ts`](src/common/guards/jwt-auth.guard.ts.md) — Guard `JwtAuthGuard`.
