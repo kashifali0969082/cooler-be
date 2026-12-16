@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**29 of 77 source files documented.**
+**30 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -72,3 +72,7 @@ Reference notes for the source files in this repository, one page per file: expo
 - [`set-new-password.dto.ts`](src/modules/auth/dto/set-new-password.dto.ts.md) — DTO definitions `setNewPasswordDto`.
 - [`update-auth.dto.ts`](src/modules/auth/dto/update-auth.dto.ts.md) — DTO definitions `UpdateAuthDto`.
 - [`verify-otp.dto.ts`](src/modules/auth/dto/verify-otp.dto.ts.md) — DTO definitions `verifyOtpCodeDto`.
+
+## `src/modules/auth/guards/`
+
+- [`local-auth.guard.ts`](src/modules/auth/guards/local-auth.guard.ts.md) — Guard `JwtAuthGuard`.
