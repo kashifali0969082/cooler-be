@@ -77,6 +77,6 @@ Reference notes for the source files in this repository, one page per file: expo
 
 - [`local-auth.guard.ts`](src/modules/auth/guards/local-auth.guard.ts.md) — Guard `JwtAuthGuard`.
 
-## `src/modules/auth/interface/`
+## [`src/modules/auth/interface/`](src/modules/auth/interface/README.md)
 
 - [`Jwt.interface.ts`](src/modules/auth/interface/Jwt.interface.ts.md) — Type definitions `JwtPayload`.
