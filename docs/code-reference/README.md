@@ -3,7 +3,7 @@
 
 Reference notes for the source files in this repository, one page per file: exports, functions, classes, endpoints and dependencies, read straight from the code.
 
-**7 of 77 source files documented.**
+**8 of 77 source files documented.**
 
 ## [`src/common/constants/`](src/common/constants/README.md)
 
@@ -20,3 +20,7 @@ Reference notes for the source files in this repository, one page per file: expo
 ## [`src/common/dto/`](src/common/dto/README.md)
 
 - [`error.dto.ts`](src/common/dto/error.dto.ts.md) — DTO definitions `ErrorDTO`.
+
+## `src/common/enums/`
+
+- [`roles.enum.ts`](src/common/enums/roles.enum.ts.md) — Type definitions `Role`.
